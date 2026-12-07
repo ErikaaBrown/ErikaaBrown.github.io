@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-06T15:44:06.479Z",
+ "updated": "2026-12-07T19:45:29.245Z",
  "articles": [
   {
    "id": 0,
+   "source": "Psyche",
+   "cc": false,
+   "lang": "en",
+   "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+   "author": "Willis Klein",
+   "date": "2026-12-07",
+   "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+   "image": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto",
+   "summary": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein Read on Psyche",
+   "contentHtml": ""
+  },
+  {
+   "id": 1,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -15,7 +28,7 @@
    "contentHtml": ""
   },
   {
-   "id": 1,
+   "id": 2,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -28,7 +41,7 @@
    "contentHtml": ""
   },
   {
-   "id": 2,
+   "id": 3,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -41,7 +54,7 @@
    "contentHtml": ""
   },
   {
-   "id": 3,
+   "id": 4,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -54,7 +67,7 @@
    "contentHtml": ""
   },
   {
-   "id": 4,
+   "id": 5,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -67,7 +80,7 @@
    "contentHtml": ""
   },
   {
-   "id": 5,
+   "id": 6,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -80,7 +93,7 @@
    "contentHtml": ""
   },
   {
-   "id": 6,
+   "id": 7,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -93,7 +106,7 @@
    "contentHtml": ""
   },
   {
-   "id": 7,
+   "id": 8,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -106,7 +119,7 @@
    "contentHtml": ""
   },
   {
-   "id": 8,
+   "id": 9,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -119,7 +132,7 @@
    "contentHtml": ""
   },
   {
-   "id": 9,
+   "id": 10,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -132,7 +145,7 @@
    "contentHtml": ""
   },
   {
-   "id": 10,
+   "id": 11,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -145,7 +158,7 @@
    "contentHtml": ""
   },
   {
-   "id": 11,
+   "id": 12,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -158,7 +171,7 @@
    "contentHtml": ""
   },
   {
-   "id": 12,
+   "id": 13,
    "source": "The Conversation",
    "cc": true,
    "lang": "en",
@@ -171,7 +184,7 @@
    "contentHtml": "<figure><img src=\"https://images.theconversation.com/files/774108/original/file-20261125-62-d8gv5s.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C6709%2C4472&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop\" alt=\"\" loading=\"lazy\"><figcaption> <a href=\"https://www.gettyimages.com.au/detail/photo/lonely-pet-owner-girl-in-need-of-comfort-emotional-royalty-free-image/2064102109?phrase=renter%20with%20cat%20lounge%20stress&amp;searchscope=image,film\" target=\"_blank\" rel=\"noopener nofollow\">Dima Berlin/Getty</a></figcaption></figure><p>Australia is facing two crises at once. The first is <a href=\"https://www.aihw.gov.au/reports/burden-of-disease/australian-burden-of-disease-study-2024/contents/summary\" target=\"_blank\" rel=\"noopener nofollow\">mental health and substance use</a> and the second, <a href=\"https://nhsac.gov.au/news/state-housing-system-2026\" target=\"_blank\" rel=\"noopener nofollow\">housing affordability</a>.</p>\n\n<p>Previous research has linked high housing costs to <a href=\"https://theconversation.com/housing-stress-takes-a-toll-on-mental-health-heres-what-we-can-do-about-it-259434\" target=\"_blank\" rel=\"noopener nofollow\">worse mental health</a>, with impacts often lasting <a href=\"https://theconversation.com/poor-housing-leaves-its-mark-on-our-mental-health-for-years-to-come-120595\" target=\"_blank\" rel=\"noopener nofollow\">years</a>. </p>\n\n<p>In <a href=\"https://doi.org/10.1007/s00127-026-03250-w\" target=\"_blank\" rel=\"noopener nofollow\">our new research</a>, we also wanted to know how Australian’s mental health varied across a broader range of housing circumstances, including homelessness, renting, owning an investment property while renting elsewhere, and owning your home with a mortgage.</p>\n\n<p>We found a stark gap in the mental health of homeowners and renters – even those with investment properties.</p>\n\n\n<p>\n  <em>\n    <strong>\n      Read more:\n      <a href=\"https://theconversation.com/poor-housing-leaves-its-mark-on-our-mental-health-for-years-to-come-120595\" target=\"_blank\" rel=\"noopener nofollow\">Poor housing leaves its mark on our mental health for years to come</a>\n    </strong>\n  </em>\n</p>\n\n\n\n<h2>What we looked at</h2>\n\n<p>Our <a href=\"https://doi.org/10.1007/s00127-026-03250-w\" target=\"_blank\" rel=\"noopener nofollow\">research</a> analysed data from Australia’s most comprehensive, nationally representative <a href=\"https://www.abs.gov.au/statistics/health/mental-health/national-study-mental-health-and-wellbeing/latest-release\" target=\"_blank\" rel=\"noopener nofollow\">study</a> of mental health. </p>\n\n<p>Conducted for the first time in 13 years, the survey assessed almost 16,000 Australians aged 16–85 to determine whether they met the criteria for common mental disorders, including anxiety disorder and depression.</p>\n\n<p>We compared the odds someone would meet the criteria for a mental disorder across different housing conditions. Our analysis also accounted for demographic and socioeconomic differences that could affect the odds, such as their age, sex, income, employment, education, physical health, or who lived lived in the household.</p>\n\n\n\n<h2>Mental health is split by housing disadvantage</h2>\n\n<p>In Australia, <a href=\"https://www.aihw.gov.au/reports/australias-welfare/home-ownership-and-housing-tenure\" target=\"_blank\" rel=\"noopener nofollow\">only about 32%</a> of households own their home outright (without a mortgage). 35% of households own with a mortgage and 31% of Australian households are renters, with the majority (26%) renting from private landlords.  </p>\n\n<p>In our study, we found renters without an investment property had 45% higher odds of having a mental disorder than people who owned their home with a mortgage. </p>\n\n<p>Renters who owned an investment property had 93% higher odds than homeowners with mortgages. </p>\n\n<p>This is sometimes known as “rentvesting”: renting where you live while owning an investment property elsewhere. It is often seen as a way to get a foot on the <a href=\"https://www.dha.gov.au/investing/investor-resources/investor-news/rentvesting-modern-approach-property-investment\" target=\"_blank\" rel=\"noopener nofollow\">property ladder</a>. </p>\n\n<p>But our research suggests the mental health divide between renters and homeowners with a mortgage also extends to people who own a property elsewhere. </p>\n\n<p>We suspect this could partly be due to the financial pressure of covering both rent and a home loan. People may also be “rentvesting” due to constraints, such as the property they own being far away from where they work.</p>\n\n<p>So, despite owning property, this group are still likely impacted by the overall precarity and poor conditions in the rental sector. </p>\n\n<h2>Everyday housing costs also affect mental health</h2>\n\n<p>We also found Australians who struggled to afford heating or cooling had twice the odds of meeting the criteria for a common mental disorder than those who could afford it. This finding aligns with <a href=\"https://doi.org/10.1016/j.lanwpc.2023.100734\" target=\"_blank\" rel=\"noopener nofollow\">previous research</a> some of us have done. Generally, renters are <a href=\"https://www.ahuri.edu.au/research/final-reports/338\" target=\"_blank\" rel=\"noopener nofollow\">more likely</a> to face energy hardship than owners. </p>\n\n<p>Those struggling to afford utility bills, rent and mortgage payments had 65% and 71% higher odds of experiencing a mental disorder than those without these struggles. </p>\n\n<p>People who said they had needed housing or financial assistance in the past year were had more than ten times higher odds of having a mental disorder, compared to those who didn’t need this kind of help.</p>\n\n\n\n<h2>What about homelessness?</h2>\n\n<p>People who had experienced homelessness in the past had higher odds of meeting a mental disorder’s criteria at the time of the survey – even if their homelessness was more than a decade earlier. </p>\n\n<p>This is important because housing insecurity is often discussed as an immediate crisis which can be addressed by securing accommodation. Our findings suggest this group may need ongoing mental health support, long after they have found a home.</p>\n\n<p>The relationships between housing and mental health are complex and can <a href=\"https://www.cambridge.org/core/journals/bjpsych-bulletin/article/homelessness-housing-instability-and-mentalhealthmakingtheconnections/9F3CE592DBF5909AF29330FCCE5BD4C4\" target=\"_blank\" rel=\"noopener nofollow\">influence each other</a>. For example, having a mental disorder can make securing and maintaining somewhere to live more difficult, while housing insecurity may contribute to poor mental health. </p>\n\n<p>Our research looks at one point in time in people’s lives, so it can’t establish which comes first. But it shows housing and mental health are deeply interconnected.</p>\n\n\n\n<h2>What needs to change?</h2>\n\n<p>Australia’s housing and mental health crises are often treated as separate policy challenges, despite <a href=\"https://www.ahuri.edu.au/sites/default/files/migration/documents/Final-Report-Trajectories-the-interplay-between-housing-and-mental-health-pathways.pdf\" target=\"_blank\" rel=\"noopener nofollow\">growing recognition</a> the two are entwined. Our research reinforces the need to look at ways they can be addressed together.</p>\n\n<p>It’s common for mental health professionals to ask about our relationships, work or sleep. But it may also be helpful to ask about concerns or worries patients have about their housing, difficulty paying bills or past homelessness. </p>\n\n<p>This will be particularly useful when health professionals have a service to refer people to – such as tenancy support, financial counselling or a community-based program that integrates mental health support with <a href=\"https://www.health.nsw.gov.au/mentalhealth/resources/Pages/cls-hasi-eval-rpt.aspx\" target=\"_blank\" rel=\"noopener nofollow\">housing</a> and <a href=\"https://www.health.nsw.gov.au/mentalhealth/resources/Pages/housing-in-reach-evaluation.aspx\" target=\"_blank\" rel=\"noopener nofollow\">homelessness support</a>. Expanding access to these programs should be a priority, particularly for those experiencing serious mental illness and housing insecurity. </p>\n\n<p>Housing policy also plays a key role. By increasing the supply of social and community housing, governments could give an affordable housing option to people priced out of the rental market. </p>\n\n<p>Better protections can <a href=\"https://www.ahuri.edu.au/analysis/brief/making-renting-fairer-ahuri-research-and-homes-australia-priorities\" target=\"_blank\" rel=\"noopener nofollow\">strengthen renters’ rights</a> and provide more stability and certainty, such as longer-term leases and rules that cap rent increases.</p>\n\n<p>Adopting <a href=\"https://theconversation.com/victoria-is-raising-minimum-rental-standards-its-good-news-for-tenants-and-the-environment-231679\" target=\"_blank\" rel=\"noopener nofollow\">minimum rental housing standards</a> – for example, requiring insulation – can help renters keep their homes comfortable and safe in <a href=\"https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/\" target=\"_blank\" rel=\"noopener nofollow\">increasingly extreme weather conditions</a>, and ensures a minimum standard of quality.</p>\n\n<p>A mental health professional can help someone manage their anxiety or depression. But whether or not that person can afford to turn on the heater or air con – and feel safe they’ll still have somewhere to live in six months – will depend on the decisions governments make about housing.</p><img src=\"https://counter.theconversation.com/content/296159/count.gif\" alt=\"The Conversation\" loading=\"lazy\">\n<p><em>Marlee Bower is an unpaid board director for the Haymarket Foundation, a homelessness service in Sydney. She receives funding from the Henry Halloran Urban and Regional Research Initiative Incubator Scheme and the National Health and and Medical Research Council. </em></p><p><em>Gareth Bryant receives funding from the Australian Research Council. </em></p><p><em>Lyrian Daniel receives funding from the Australian Housing and Urban Research Institute and Energy Consumers Australia. </em></p>"
   },
   {
-   "id": 13,
+   "id": 14,
    "source": "The Conversation",
    "cc": true,
    "lang": "en",
@@ -184,7 +197,7 @@
    "contentHtml": "<figure><img src=\"https://images.theconversation.com/files/774057/original/file-20261124-62-rug3py.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C7870%2C5246&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop\" alt=\"\" loading=\"lazy\"><figcaption> <a href=\"https://www.gettyimages.co.nz/detail/photo/contemplative-moment-captured-in-a-dimly-lit-royalty-free-image/2239004173\" target=\"_blank\" rel=\"noopener nofollow\">Getty Images</a></figcaption></figure><p>For the thousands of New Zealanders with <a href=\"https://www.mentalhealth.org.nz/explore-mental-health-wellbeing/mental-health-conditions/borderline-personality-disorder/\" target=\"_blank\" rel=\"noopener nofollow\">borderline personality disorder</a>, everyday life can be immensely difficult to navigate.</p>\n\n<p>They can experience a range of intense emotions, from low self-esteem to <a href=\"https://theconversation.com/many-of-us-feel-empty-understanding-what-it-means-is-important-for-improving-our-mental-health-163035\" target=\"_blank\" rel=\"noopener nofollow\">feelings of emptiness</a> and fears of abandonment. These feelings can, in turn, lead to impulsive behaviour, turbulent relationships, and frequent mental health crises.</p>\n\n<p><a href=\"https://journals.sagepub.com/doi/full/10.1177/00048674261498135#bibr13-00048674261498135\" target=\"_blank\" rel=\"noopener nofollow\">Our new research</a> reveals another troubling aspect. Those diagnosed with borderline personality disorder through New Zealand’s publicly funded health services have an overall mortality rate nearly six times that of the general population.</p>\n\n<p>Our findings tell us more about a condition that <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10786009/\" target=\"_blank\" rel=\"noopener nofollow\">remains poorly understood</a> and <a href=\"https://pubmed.ncbi.nlm.nih.gov/20564878/\" target=\"_blank\" rel=\"noopener nofollow\">often goes undiagnosed</a>. They also show why people living with it need better care for their physical health as well as their mental health.</p>\n\n<h2>A complex diagnosis</h2>\n\n<p>Symptoms of borderline personality disorder usually appear during adolescence and <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10786009/\" target=\"_blank\" rel=\"noopener nofollow\">estimates suggest</a> between 0.7% and 2.7% of people will experience the condition at some point in their lives.</p>\n\n<p>But the diagnosis itself is controversial. <a href=\"https://theconversation.com/we-need-to-treat-borderline-personality-disorder-for-what-it-really-is-a-response-to-trauma-115549\" target=\"_blank\" rel=\"noopener nofollow\">Some researchers argue</a> the disorder is better understood as a difficulty regulating emotions, often linked to <a href=\"https://psycnet.apa.org/record/2015-19768-004\" target=\"_blank\" rel=\"noopener nofollow\">childhood trauma</a>. They also question the term “personality disorder”, warning that it can wrongly suggest people have fixed character flaws.</p>\n\n<p>Whatever the terminology, those diagnosed can experience considerable distress and difficulties in everyday life.</p>\n\n<p><a href=\"https://www.mentalhealth.org.nz/explore-mental-health-wellbeing/mental-health-conditions/self-harm/\" target=\"_blank\" rel=\"noopener nofollow\">Self-harm</a> and <a href=\"https://www.healthnz.govt.nz/health-topics/conditions-treatments/mental-health-conditions/suicide-prevention\" target=\"_blank\" rel=\"noopener nofollow\">suicidal behaviour</a> are also common. Research suggests more than half of people with the disorder will attempt suicide at least once, and <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0163834325000933\" target=\"_blank\" rel=\"noopener nofollow\">around 6% will die by suicide</a>.</p>\n\n<p>But much less is known about deaths from other causes. And, until now, no study had examined mortality among people diagnosed in Aotearoa New Zealand.</p>\n\n\n\n<h2>Uncovering the burden</h2>\n\n<p>In our analysis, we examined the health records of more than 10,000 New Zealanders diagnosed with the condition over a 13-year period.</p>\n\n<p>These records covered people who had accessed specialist mental health services, attended emergency departments, or been admitted to hospital. We tracked deaths among this group and compared their mortality rates with those of the wider New Zealand population, accounting for differences in age and gender.</p>\n\n<p>Suicide accounted for around a third of all deaths, with the suicide mortality rate 29 times higher than in the general population.</p>\n\n<p>But this was only part of the picture. Deaths from other causes were more than four times higher than in the general population, while the overall mortality rate was nearly six times higher.</p>\n\n<p>These included deaths from cardiovascular disease, cancer, and respiratory conditions, as well as non-natural causes other than suicide.</p>\n\n<p>In all, our results suggest borderline personality disorder is associated with one of the highest mortality rates <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4102288/\" target=\"_blank\" rel=\"noopener nofollow\">among any mental health condition</a>.</p>\n\n<p>There are, however, important limitations. Because our study drew on hospital and specialist mental health records, it largely captured people with more severe symptoms or complex health needs.</p>\n\n<p>Most (84%) had also been diagnosed with at least one other mental health condition, while more than a third had three or more additional diagnoses.</p>\n\n<p>Many people with borderline personality disorder never receive a formal diagnosis or access specialist care. Our findings therefore cannot be taken as representative of everyone living with the condition.</p>\n\n<h2>What needs to change?</h2>\n\n<p>Our findings raise important questions about the care people with borderline personality disorder receive in Aotearoa New Zealand. Despite accessing health services, those in our study experienced much higher mortality rates than the general population.</p>\n\n<p>The higher number of deaths from causes other than suicide also points to the need for better physical healthcare, including regular screening and treatment alongside mental health support.</p>\n\n<p>Another concern is <a href=\"https://link.springer.com/article/10.1186/s13033-022-00558-3\" target=\"_blank\" rel=\"noopener nofollow\">the stigma</a> people with the condition can face when seeking help. This can affect how they are treated and make it harder to access appropriate care. Addressing these attitudes, both among individual health professionals and across the wider health system, is an important part of improving care.</p>\n\n<p>Many people with the condition also tend to seek help when they are already in crisis. Treatment at these times often involves approaches with little evidence of long-term benefit, including <a href=\"https://link.springer.com/article/10.1007/s00127-020-01876-y\" target=\"_blank\" rel=\"noopener nofollow\">hospital admissions</a> and <a href=\"https://www.cambridge.org/core/journals/bjpsych-open/article/polypharmacy-in-the-treatment-of-people-diagnosed-with-borderline-personality-disorder-repeated-crosssectional-study-using-new-zealands-national-databases/6BB199F489D555F67D33F4FBE68301AA\" target=\"_blank\" rel=\"noopener nofollow\">the use of multiple medications</a>.</p>\n\n<p>By contrast, psychological treatments such as <a href=\"https://www.nzdoctor.co.nz/article/educate/practice/what-dialectical-behaviour-therapy-and-who-might-benefit-it\" target=\"_blank\" rel=\"noopener nofollow\">dialectical behaviour therapy</a> – which teaches practical skills for managing intense emotions and improving relationships – have been shown to be <a href=\"https://www.cochrane.org/evidence/CD012955_psychological-therapies-people-borderline-personality-disorder'\" target=\"_blank\" rel=\"noopener nofollow\">effective</a> and <a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0171592\" target=\"_blank\" rel=\"noopener nofollow\">cost-effective</a>.</p>\n\n<p>Making these treatments more widely available, before people reach crisis point, could help improve outcomes for those living with borderline personality disorder.</p><img src=\"https://counter.theconversation.com/content/296686/count.gif\" alt=\"The Conversation\" loading=\"lazy\">\n<p><em>The authors do not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment.</em></p>"
   },
   {
-   "id": 14,
+   "id": 15,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -197,7 +210,7 @@
    "contentHtml": ""
   },
   {
-   "id": 15,
+   "id": 16,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -210,7 +223,7 @@
    "contentHtml": ""
   },
   {
-   "id": 16,
+   "id": 17,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -223,7 +236,7 @@
    "contentHtml": ""
   },
   {
-   "id": 17,
+   "id": 18,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -236,7 +249,7 @@
    "contentHtml": ""
   },
   {
-   "id": 18,
+   "id": 19,
    "source": "The Conversation",
    "cc": true,
    "lang": "en",
@@ -249,7 +262,7 @@
    "contentHtml": "<figure><img src=\"https://images.theconversation.com/files/773689/original/file-20261123-62-2x6hze.jpg?ixlib=rb-4.1.1&amp;rect=899%2C0%2C4855%2C3237&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop\" alt=\"\" loading=\"lazy\"><figcaption>Gaming disorder can develop when someone loses control over their gaming habits and continues to play despite negative effects on their everyday life. <a href=\"https://www.shutterstock.com/image-photo/boy-addicted-video-game-playing-headphones-2414803623?trackingId=fe4f2075-eaf8-4490-ae62-835449b8faa2&amp;listId=searchResults\" target=\"_blank\" rel=\"noopener nofollow\">Studio Nut/Shutterstock</a></figcaption></figure><p>Most people who play video games can spend hours enjoying them without experiencing any problems. But for a small minority, gaming becomes so important that relationships, education or work begin to suffer. How can we tell when enthusiasm has become a disorder?</p>\n\n<p>In 2019, the World Health Organization (WHO) formally <a href=\"https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder\" target=\"_blank\" rel=\"noopener nofollow\">recognised gaming disorder</a> in its International Classification of Diseases. It describes a persistent pattern in which someone loses control over <a href=\"https://theconversation.com/topics/gaming-1806\" target=\"_blank\" rel=\"noopener nofollow\">gaming</a>, gives it priority over other activities and continues playing despite harmful consequences. For a diagnosis, the behaviour must seriously affect everyday life, usually for at least 12 months.</p>\n\n<p>The diagnosis has prompted debate. Gaming brings enjoyment and social connection to millions of people, and researchers disagree about where intense involvement ends and a clinical problem begins.</p>\n\n<p>In 2013, the American Psychiatric Association included “internet gaming disorder” in its diagnostic manual. However, it classified it as a <a href=\"https://www.psychiatry.org/patients-families/internet-gaming/\" target=\"_blank\" rel=\"noopener nofollow\">condition requiring further study</a> rather than an established diagnosis. The WHO subsequently adopted its own diagnostic criteria for gaming disorder.</p>\n\n<p>I have researched problematic gaming for decades, beginning with work examining similarities between <a href=\"https://www.sciencedirect.com/science/article/abs/pii/014019719190045S\" target=\"_blank\" rel=\"noopener nofollow\">video games and slot machines</a>. Researchers use terms such as “excessive gaming”, “problematic gaming” and “gaming addiction”, sometimes interchangeably. I regard addiction as the extreme end of a spectrum of gaming-related difficulties. The crucial question is whether someone is losing control and experiencing harm.</p>\n\n<h2>Why some people are more vulnerable</h2>\n\n<p>In a <a href=\"https://www.sciencedirect.com/science/article/pii/S0010440X23000135\" target=\"_blank\" rel=\"noopener nofollow\">review of research</a>, my colleagues and I examined what may contribute to the development of gaming disorder. We found that no single factor explains it. Personality, motivations for playing, mental health, biological differences and the design of games can all play a part.</p>\n\n<p>Research has repeatedly found an <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0306460321003786\" target=\"_blank\" rel=\"noopener nofollow\">association between gaming disorder</a> and a personality trait known as neuroticism. People with higher levels of neuroticism tend to be more sensitive to stress and more prone to negative emotions.</p>\n\n<p>People who experience more anxiety or distress may find virtual worlds reassuring or easier to control than their everyday circumstances. Gaming can offer temporary relief, but relying on it to escape difficulties may become problematic.</p>\n\n<p>Gaming disorder has been linked to <a href=\"https://pubmed.ncbi.nlm.nih.gov/40288452/\" target=\"_blank\" rel=\"noopener nofollow\">depression and anxiety</a>. Research also suggests that people with <a href=\"https://pubmed.ncbi.nlm.nih.gov/38391728/\" target=\"_blank\" rel=\"noopener nofollow\">ADHD or autism</a> may be more likely to develop problems with gaming. Some studies have found a link between problematic gaming and <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8943245/\" target=\"_blank\" rel=\"noopener nofollow\">suicidal thoughts</a>, although this does not mean that gaming causes them.</p>\n\n<p>However, much of this <a href=\"https://www.sciencedirect.com/science/article/pii/S0010440X23000135\" target=\"_blank\" rel=\"noopener nofollow\">research on mental health</a> examines people’s gaming habits and mental health at a single point in time. We cannot assume that gaming causes these difficulties, or that they necessarily cause gaming disorder. The relationship may work in both directions.</p>\n\n<p><a href=\"https://onlinelibrary.wiley.com/doi/10.1111/adb.13093\" target=\"_blank\" rel=\"noopener nofollow\">Studies using brain scans</a> have identified differences in the brains of some people with problematic gaming. These differences occur in areas involved in how people respond to rewards, make decisions and control their behaviour.</p>\n\n<p>Similar findings have been reported in research on other addictions. However, we cannot tell from these studies whether the brain differences existed before the gaming problems began or developed alongside them.</p>\n\n<p>The games people choose may also matter. “Massively multiplayer online role-playing games” have frequently been <a href=\"https://www.sciencedirect.com/science/article/pii/S0010440X23000135\" target=\"_blank\" rel=\"noopener nofollow\">associated with problematic gaming</a>. In these games, large numbers of players share a virtual world that continues to exist even when they log off.</p>\n\n<p>Researchers have also identified links with shooting and strategy games. But games vary considerably, as do the people who play them. A game’s genre alone does not make it addictive.</p>\n\n<p>Game design can encourage repeated play through challenges, achievements and rewards. Some rewards arrive unpredictably, giving players a reason to try again because the next attempt might bring something valuable.</p>\n\n<p>Psychologists call one form of this “variable-ratio reinforcement”. Players receive rewards but cannot predict how many attempts it will take to earn them. Such <a href=\"https://link.springer.com/article/10.1007/s40429-017-0162-y\" target=\"_blank\" rel=\"noopener nofollow\">reward systems</a> can help explain why some players find it difficult to stop, although their effects differ from person to person.</p>\n\n\n\n<p>There are also concerns about how some games make money. Some games offer microtransactions, which allow players to spend real money on items or features within the game. These include loot boxes, which provide random virtual rewards without players knowing exactly what they will receive. The resemblance to gambling has attracted particular attention because loot boxes can be available to children.</p>\n\n<p>A <a href=\"https://www.sciencedirect.com/science/article/pii/S0747563222000413\" target=\"_blank\" rel=\"noopener nofollow\">systematic review of research</a> found associations between spending on loot boxes and both problematic gambling and gaming. However, this evidence does not establish that buying loot boxes causes either condition. Nor does it establish that buying loot boxes leads people into gambling later.</p>\n\n<h2>When should someone seek help?</h2>\n\n<p>One warning sign is being unable to cut back on gaming despite repeated attempts. Others include withdrawing from relationships or losing interest in other activities. Some people continue playing even when gaming is seriously affecting their work or education.</p>\n\n<p>Some people become irritable or anxious when they cannot play, or conceal how much time they spend gaming. No single warning sign is enough to diagnose gaming disorder, but ongoing problems deserve attention.</p>\n\n<p>If gaming is taking over someone’s life, they can seek help from a GP or mental health professional. These professionals can help assess the problem and determine whether specialist support is needed.</p>\n\n<p>In England, the NHS also has a <a href=\"https://www.cnwl.nhs.uk/national-centre-gaming-disorders\" target=\"_blank\" rel=\"noopener nofollow\">National Centre for Gaming Disorders</a>, which provides specialist support for people aged 13 and over.</p>\n\n<p>It is equally important to remember that many people play for long periods without suffering any harm. As I have argued throughout my research, the difference between a healthy enthusiasm and an addiction is that one adds to life while the other takes away from it.</p><img src=\"https://counter.theconversation.com/content/297203/count.gif\" alt=\"The Conversation\" loading=\"lazy\">\n<p><em>Dr. Mark Griffiths has received research funding from a wide range of organizations including the Economic and Social Research Council, the British Academy, the Responsibility in Gambling Trust, and Norsk Tipping. He has also carried out consultancy for numerous gaming companies in the area of social responsibility and responsible gaming (including Camelot Plc). Views expressed here are his own and not those of these funding bodies.</em></p>"
   },
   {
-   "id": 19,
+   "id": 20,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -262,7 +275,7 @@
    "contentHtml": ""
   },
   {
-   "id": 20,
+   "id": 21,
    "source": "The Conversation",
    "cc": true,
    "lang": "en",
@@ -275,7 +288,7 @@
    "contentHtml": "<figure><img src=\"https://images.theconversation.com/files/774154/original/file-20261125-63-ics4tz.jpg?ixlib=rb-4.1.1&amp;rect=99%2C0%2C5816%2C3877&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop\" alt=\"\" loading=\"lazy\"><figcaption> <a href=\"https://www.shutterstock.com/image-photo/gen-z-woman-contemplating-public-park-2609632517?trackingId=2c4c47d5-41b8-4de0-9283-612b9cabaad0&amp;listId=searchResults\" target=\"_blank\" rel=\"noopener nofollow\">YesPhotographers/Shutterstock.com</a></figcaption></figure><p>Something is changing in Britain’s bedrooms. People in their late teens and early twenties are having sex later and less often than previous generations, and one in three 16- to 24-year-olds now say they have never had sex.</p>\n\n<p>These are among the headline findings from the latest <a href=\"https://www.sciencedirect.com/science/article/pii/S0140673626017666\" target=\"_blank\" rel=\"noopener nofollow\">British National Survey of Sexual Attitudes and Lifestyles</a> (Natsal-4), the once-a-decade study that has tracked the nation’s <a href=\"https://theconversation.com/topics/sex-114\" target=\"_blank\" rel=\"noopener nofollow\">sex</a> lives since 1990. The latest survey,  published across five papers in the Lancet, shows just how much has changed in young people’s sex lives in the last ten years.</p>\n\n<p>At first glance, the headline finding could be seen as good news. Perhaps young people are taking more time before becoming sexually active and making decisions that feel right for them. </p>\n\n<p>Yet alongside changes in sexual activity, Natsal-4 also found that young people had the <a href=\"https://www.sciencedirect.com/science/article/pii/S0140673626017137\" target=\"_blank\" rel=\"noopener nofollow\">lowest sexual wellbeing</a> of any age group surveyed. At a time of life when sex is often assumed to be carefree, nearly one in four women aged 16-24, and almost one in five men of the same age, had low sexual wellbeing. Across all participants aged 16-59, the figure was closer to one in seven.</p>\n\n<p><a href=\"https://srh.bmj.com/content/early/2026/06/22/bmjsrh-2025-203200\" target=\"_blank\" rel=\"noopener nofollow\">Sexual wellbeing</a> is about much more than whether someone is having sex, or even whether that sex is enjoyable. It is about how people feel about this part of their lives. Do they feel comfortable and confident in themselves? Do they feel respected by others? Can they think or talk about sex without shame or embarrassment? Do they feel able to make choices that are right for them, and get support when they need it?</p>\n\n<p>Sex and relationships are woven into many people’s sense of identity, connection with others, and overall wellbeing. Yet conversations about sex – particularly with young people – often focus on what can go wrong, rather than what helps people feel secure and at ease.</p>\n\n<p>A young person might manage to avoid an unplanned pregnancy or a sexually transmitted infection, but still struggle with feelings of shame about sex. And concerns about sexual wellbeing are not limited to those who are sexually active. Young people who are not having sex may also experience pressures or worries.</p>\n\n<p>The decline in sexual activity may matter less than whether young people feel comfortable and confident about their sex lives. </p>\n\n<p>It’s not easy to say why this decline in sexual activity is happening. Young adults today <a href=\"https://www.independent.co.uk/bulletin/news/young-people-finances-money-trussell-neets-b3039091.html\" target=\"_blank\" rel=\"noopener nofollow\">face major economic pressures</a>: insecure employment, high housing costs and delayed financial independence. There are fewer opportunities to meet and connect with others in-person, while social media and digital technologies have created new sources of social comparison, scrutiny and anxiety. </p>\n\n<p>The COVID pandemic also disrupted a critical period of social and relationship development for <a href=\"https://pubmed.ncbi.nlm.nih.gov/36973042/\" target=\"_blank\" rel=\"noopener nofollow\">many of today’s young people</a>. </p>\n\n<p>In the Natsal-4 survey, people with low sexual wellbeing were more likely to report symptoms of anxiety and depression, and this was particularly the case for men. This relationship almost certainly works in both directions. Poor mental health may make it harder to form or maintain intimate relationships, while worries about sex and intimacy may themselves contribute to emotional distress. </p>\n\n<p>Although we cannot say what causes what, the findings reinforce a simple point: if we care about mental wellbeing, we need to care about sexual wellbeing too, as the evidence shows the two are so intimately intertwined.</p>\n\n<figure>\n            <img src=\"https://images.theconversation.com/files/774300/original/file-20261125-76-5lloeq.jpg?ixlib=rb-4.1.1&amp;q=45&amp;auto=format&amp;w=754&amp;fit=clip\" alt=\"Young man studying at home.\" loading=\"lazy\">\n            <figcaption>\n              COVID also disrupted young people’s relationships.\n              <a href=\"https://www.shutterstock.com/image-photo/distance-learning-concept-serious-african-american-2581296905?trackingId=beef1040-0723-4976-b9b8-94667d9b0b1a&amp;listId=searchResults\" target=\"_blank\" rel=\"noopener nofollow\">Prostock-studio/Shutterstock.com</a>\n            </figcaption>\n          </figure>\n\n<h2>Different for women and men</h2>\n\n<p>Low sexual wellbeing is not experienced in the same way by everyone. While overall levels of low sexual wellbeing were similar in men and women of all age groups (one in seven), the patterns underlying them differed in important ways. </p>\n\n<p>Women were more likely than men to report having someone they could talk to openly about their sex life. At the same time, they were more likely to report being upset with others about past sexual experiences. </p>\n\n<p>Men, meanwhile, were more likely to report having a pleasurable sex life, but also more likely to feel shame about some of their thoughts and desires.</p>\n\n<p>These differences reflect the distinct social pressures and expectations that continue to shape women’s and men’s experiences of sex and relationships. They also suggest that improving sexual wellbeing is unlikely to be as simple as increasing knowledge. It may also require enabling people to talk openly about insecurities and expectations in their sexual lives.</p>\n\n<p>For years, public discussions about young people’s sexual lives have focused on whether they are having sex, at what age and how often. The latest Natsal findings suggest that we need to pay attention not only to what they do, but also to how they feel. For many young people, sexual wellbeing remains an overlooked part of the picture. It is time to start talking about it.</p>\n\n<p><em>Correction: “males” and “females” has been changed to “men” and “women” to accurately reflect the terminology used in the survey.</em></p><img src=\"https://counter.theconversation.com/content/297107/count.gif\" alt=\"The Conversation\" loading=\"lazy\">\n<p><em>Kirstin Mitchell receives funding from Scottish Government to research and embed sexual wellbeing in sexual health services nationally. The Natsal-4 study was funded by a grant from the Wellcome Trust with contributions from the UK ESRC and UK NIHR. Kirstin has received speaker fees from the College of Sexual and Relationships Therapists and travel reimbursement from the College of Sexual and Reproductive Health to talk on sexual wellbeing. In 2026, after the submission of the Natsal sexual wellbeing paper, Kirstin was an unpaid contributor to an educational series hosted by Reckitt (manufacturer of Durex condoms).</em></p><p><em>Ruth Lewis receives funding from Scottish Government to research and embed sexual wellbeing in sexual health services nationally.</em></p>"
   },
   {
-   "id": 21,
+   "id": 22,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -288,7 +301,7 @@
    "contentHtml": ""
   },
   {
-   "id": 22,
+   "id": 23,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -301,7 +314,7 @@
    "contentHtml": ""
   },
   {
-   "id": 23,
+   "id": 24,
    "source": "The Conversation",
    "cc": true,
    "lang": "en",
@@ -314,7 +327,7 @@
    "contentHtml": "<figure><img src=\"https://images.theconversation.com/files/774210/original/file-20261125-62-m5eauu.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C999%2C666&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop\" alt=\"\" loading=\"lazy\"><figcaption>Playing video games can offer opportunities to socialise, relieve stress and develop cognitive skills. <a href=\"https://www.shutterstock.com/image-photo/excited-young-adult-couple-playing-video-2580136379?trackingId=b34c6aec-62d0-4be1-a982-7847d8604e48&amp;listId=searchResults\" target=\"_blank\" rel=\"noopener nofollow\">Miljan Zivkovic/Shutterstock</a></figcaption></figure><p>After 13 years of anticipation, Grand Theft Auto 6 has finally arrived, with fans around the world celebrating the latest instalment of one of gaming’s most successful franchises.</p>\n\n<p>The excitement surrounding its release has also brought renewed attention to a familiar debate: what effect does playing video games have on us?</p>\n\n<p><a href=\"https://theconversation.com/topics/gaming-1806\" target=\"_blank\" rel=\"noopener nofollow\">Gaming</a> has long been associated with <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6277725/\" target=\"_blank\" rel=\"noopener nofollow\">concerns about</a> addiction and social isolation. But depending on what we play and how we engage with it, gaming can offer benefits for our cognitive abilities, social lives and physical and mental wellbeing.</p>\n\n<h2>1. Developing cognitive skills</h2>\n\n<p>Playing an action game such as Grand Theft Auto can be mentally demanding. Navigating a busy virtual city while driving, monitoring your surroundings and responding to unexpected events requires considerable attention and an ability to process information quickly.</p>\n\n<p>A <a href=\"https://cyberpsychology.eu/article/view/14598\" target=\"_blank\" rel=\"noopener nofollow\">2022 study</a> of 163 adults compared regular action video game players, whose preferred games included Grand Theft Auto and Assassin’s Creed, with people who rarely or never played video games.</p>\n\n<p>The gamers performed better on tests of mental rotation, the ability to imagine how an object would look if turned in a different direction. They were also more accurate at keeping track of multiple moving objects.</p>\n\n<p>However, the researchers could not establish whether gaming had developed these abilities or whether people with stronger spatial and attentional skills were naturally drawn to action games.</p>\n\n<p>A <a href=\"https://pubmed.ncbi.nlm.nih.gov/29172564/\" target=\"_blank\" rel=\"noopener nofollow\">review of experimental studies</a> found that playing action games could improve our ability to focus on relevant information while ignoring distractions, as well as our understanding of spatial relationships. These skills are useful in everyday activities such as navigating unfamiliar places.</p>\n\n<p>However, researchers <a href=\"https://pubmed.ncbi.nlm.nih.gov/29239631/\" target=\"_blank\" rel=\"noopener nofollow\">continue to debate</a> how far the skills developed through gaming translate into broader improvements in our thinking and learning.</p>\n\n<h2>2. Building social connections</h2>\n\n<p>Despite the perception that gaming is an isolating activity, many modern games are designed around interaction with other people. Online multiplayer games allow players to communicate, collaborate and maintain friendships across geographical distances.</p>\n\n<p><a href=\"https://doi.org/10.1016/j.chb.2014.02.023\" target=\"_blank\" rel=\"noopener nofollow\">A study</a> of 2,213 gamers and 287 non-gamers in Germany found that social gamers were generally as well connected as non-gamers, and that spending more time playing socially increased the likelihood of forming friendships online. These connections became particularly valuable during the COVID pandemic, when people had fewer opportunities to meet in person.</p>\n\n<p>Some games also encourage players to work together towards a shared goal. In massively multiplayer online games, where large numbers of people play in the same virtual world, team members may need to plan their approach and share information.</p>\n\n<p>For instance, <a href=\"https://doi.org/10.1145/3757569\" target=\"_blank\" rel=\"noopener nofollow\">research into team communication</a> in the game World of Tanks found that higher-ranked teams tended to communicate more before battles, although this does not establish that gaming improves teamwork outside the game.</p>\n\n<p>Of course, online gaming communities can expose players to <a href=\"https://doi.org/10.1177/10468781241277899\" target=\"_blank\" rel=\"noopener nofollow\">harassment or abusive behaviour</a>. The social experience depends on the game, its community and the people involved.</p>\n\n<h2>3. Promoting wellbeing and relieving stress</h2>\n\n<p>Gaming can be something to look forward to after a long day at work, offering a chance to relax and put everyday responsibilities aside.</p>\n\n<p>Completing a difficult level or overcoming an obstacle can also satisfy our <a href=\"https://doi.org/10.1007/s11031-006-9051-8\" target=\"_blank\" rel=\"noopener nofollow\">psychological need for competence</a>: the feeling that we are capable of achieving something. Even an unsuccessful attempt gives players an opportunity to adjust their approach and try again.</p>\n\n<p>Games often described as “cosy” are particularly appealing to people who prefer a slower pace, achievable goals and a relaxed atmosphere. My personal favourite is the Animal Crossing series, in which players live alongside animal characters and take on tasks such as gardening and crafting.</p>\n\n<p>In <a href=\"https://doi.org/10.1177/15554120211056125\" target=\"_blank\" rel=\"noopener nofollow\">interviews with 27 families</a>, researchers found that Animal Crossing: New Horizons helped some parents and children cope with pandemic-related stress. The National Videogame Museum’s <a href=\"https://animalcrossingdiaries.thenvm.org/\" target=\"_blank\" rel=\"noopener nofollow\">Animal Crossing Diaries</a> collects players’ experiences of the game during the pandemic.</p>\n\n<p>Some games are designed specifically for health or education rather than entertainment alone. Known as “serious games”, they can be used as part of mental health interventions. A <a href=\"https://pubmed.ncbi.nlm.nih.gov/38016487/\" target=\"_blank\" rel=\"noopener nofollow\">review of therapeutic games</a> for young people found promising effects on anxiety and depression, although more rigorous research is needed.</p>\n\n<h2>4. Encouraging physical activity</h2>\n\n<p>Not all gaming involves sitting still. “Exergames” incorporate physical movement into play, through activities such as dancing or sports simulations.</p>\n\n<p>These games can make exercise more appealing to people who find conventional workouts less engaging. <a href=\"https://doi.org/10.1080/17461391.2018.1542459\" target=\"_blank\" rel=\"noopener nofollow\">Research on virtual-reality exercise</a> suggests that adding game elements can increase enjoyment during high-intensity interval training.</p>\n\n<p>My favourite example of a game that encourages physical activity is Pokémon Go. It encourages players to walk around their neighbourhoods to collect digital creatures and visit locations, using augmented reality to add virtual objects to a view of the real world.</p>\n\n<p>A <a href=\"https://www.jmir.org/2016/12/e315/\" target=\"_blank\" rel=\"noopener nofollow\">study using fitness trackers</a> found that the most engaged Pokémon Go players increased their activity by an average of nearly 1,500 steps a day over a month. Whether that increase lasts in the longer term is less clear.</p>\n\n<h2>Finding the right balance</h2>\n\n<p>None of these benefits is guaranteed. Gaming can become harmful when it interferes with sleep, work, education or relationships.</p>\n\n<p>The World Health Organization <a href=\"https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder/\" target=\"_blank\" rel=\"noopener nofollow\">recognises gaming disorder</a> as a condition involving impaired control over gaming and continued play despite significant negative consequences. Simply spending a lot of time playing does not amount to a diagnosis.</p>\n\n\n<p>\n  <em>\n    <strong>\n      Read more:\n      <a href=\"https://theconversation.com/from-novels-to-gta-6-the-long-history-of-fears-about-addictive-entertainment-297206\" target=\"_blank\" rel=\"noopener nofollow\">From novels to GTA 6: the long history of fears about addictive entertainment</a>\n    </strong>\n  </em>\n</p>\n\n\n\n<p>Why people play also matters. A <a href=\"https://doi.org/10.1007/s11469-020-00422-w\" target=\"_blank\" rel=\"noopener nofollow\">review of research</a> linked playing primarily to escape distressing experiences with problematic gaming, although those studies could not establish cause and effect.</p>\n\n<p>Meanwhile, a <a href=\"https://doi.org/10.1098/rsos.220411\" target=\"_blank\" rel=\"noopener nofollow\">large Oxford study</a> found little evidence that the amount of time spent playing, on its own, substantially affected wellbeing.</p>\n\n<p>While it is too early to establish the specific cognitive benefits of playing Grand Theft Auto 6, research into similar games suggests that navigating its virtual world could have some benefits.</p>\n\n<p>Rather than judging all video games as good or bad, it is more useful to consider what people get from the games they enjoy and how gaming fits into the rest of their lives.</p><img src=\"https://counter.theconversation.com/content/297211/count.gif\" alt=\"The Conversation\" loading=\"lazy\">\n<p><em>George Farmer does not work for, consult, own shares in or receive funding from any company or organisation that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment.</em></p>"
   },
   {
-   "id": 24,
+   "id": 25,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -327,7 +340,7 @@
    "contentHtml": ""
   },
   {
-   "id": 25,
+   "id": 26,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -340,7 +353,7 @@
    "contentHtml": ""
   },
   {
-   "id": 26,
+   "id": 27,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -353,7 +366,7 @@
    "contentHtml": ""
   },
   {
-   "id": 27,
+   "id": 28,
    "source": "ScienceDaily",
    "cc": false,
    "lang": "en",
@@ -366,7 +379,7 @@
    "contentHtml": ""
   },
   {
-   "id": 28,
+   "id": 29,
    "source": "Psyche",
    "cc": false,
    "lang": "en",
@@ -376,19 +389,6 @@
    "url": "https://psyche.co/ideas/feeling-at-home-in-a-new-country-makes-you-a-stranger-in-the-old",
    "image": "https://images.aeonmedia.co/images/4ed838c6-53f7-49a6-aa7b-40598a28fc00/sz-final-par305491.jpg?top=120&left=0&cropWidth=2288&cropHeight=1287&width=1200&quality=75&format=auto",
    "summary": "A five-month stay in Berlin has become nearly nine years, my sense of self and home changed by a peculiar arithmetic - by Iuri Portalegre Read on Psyche",
-   "contentHtml": ""
-  },
-  {
-   "id": 29,
-   "source": "ScienceDaily",
-   "cc": false,
-   "lang": "en",
-   "title": "Cannabis users develop psychosis years earlier, and the gap grows with age",
-   "author": "",
-   "date": "2026-11-24",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
-   "image": "",
-   "summary": "A major analysis of 149 studies found that cannabis users develop psychosis an average of 2.5 years earlier than non-users, with the difference growing to more than six years among adults 30 and older. Researchers warn that cannabis-related psychiatric risks may accumulate over time, challenging…",
    "contentHtml": ""
   }
  ]
