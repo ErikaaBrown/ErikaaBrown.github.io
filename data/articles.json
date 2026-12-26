@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:56:21.507Z",
+ "updated": "2026-12-26T13:15:43.253Z",
  "articles": [
   {
    "id": 0,
@@ -136,12 +136,12 @@
    "source": "Psyche",
    "cc": false,
    "lang": "en",
-   "title": "Still attached",
-   "author": "Deborah Sarvis",
+   "title": "Afterimages",
+   "author": "Bongani Kona",
    "date": "2026-12-21",
-   "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-   "image": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
-   "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+   "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+   "image": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
+   "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
    "contentHtml": ""
   },
   {
@@ -149,12 +149,12 @@
    "source": "Psyche",
    "cc": false,
    "lang": "en",
-   "title": "Afterimages",
-   "author": "Bongani Kona",
+   "title": "Still attached",
+   "author": "Deborah Sarvis",
    "date": "2026-12-21",
-   "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
-   "image": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-   "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+   "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+   "image": "https://images.aeonmedia.co/images/755f6b67-ee9a-41c5-a949-d76595939cee/main_140849.jpg?top=142&left=0&cropWidth=2720&cropHeight=1530&width=1200&quality=75&format=auto",
+   "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
    "contentHtml": ""
   },
   {
